@@ -1,10 +1,14 @@
 pipeline {
     agent any
 
+	environment {
+		TOKEN_ESTADO = credentials('token-estado')
+	}
     stages {
         stage('Validar') {
             steps {
                 sh 'bash scripts/comprobar.sh'
+		sh 'test -n "$TOKEN_ESTADO"'
             }
         }
 
