@@ -2,7 +2,7 @@
 set -e
 
 echo "Comprobar que index.html contiene datos"
-if [[ -s ../sitio/index.html ]]; then
+if [[ -s sitio/index.html ]]; then
 	echo "Se ha encontrado el archivo .html"
 else
 	echo "No se ha encontrado el archivo .html"
@@ -10,7 +10,7 @@ else
 fi
 
 echo "Comprobar que estilos.css contiene datos"
-if [[ -s ../sitio/estilos.css ]]; then
+if [[ -s sitio/estilos.css ]]; then
 	echo "Se ha encontrado el archivo .css"
 else
 	echo "No se ha encontrado el archivo .css"
@@ -18,7 +18,7 @@ else
 fi
 
 echo "Comprobar el enlace a estilos.css"
-if grep -F 'href="estilos.css"' ../sitio/index.html; then
+if grep -F 'href="estilos.css"' sitio/index.html; then
 	echo "Se ha encontrado la referencia al estilo.css"
 else
 	echo "No se ha encontrado la referencia al estilo.css"
